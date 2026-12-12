@@ -1,65 +1,53 @@
-markdown
-<div align="center">
-  <!-- Animated Cyber-Robotics Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003B46,100:00F0FF&height=180&section=header&text=CYBER-ROBOTICS%20LAB&fontSize=38&fontColor=00F0FF&animation=twinkling&fontAlignY=35" width="100%" />
+    <!-- ==================== ANIMATED CYBER HEADER ==================== -->
+    <p align="center">
+      <img
+      src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0d1117,50:003b00,100:00ff41&text=SYSTEM_ONLINE&fontColor=00ff41&fontSize=55&animation=twinkling&fontAlignY=4
+      5&desc=ROBOTICS%20%7C%20HARDWARE%20%7C%20SYSTEMS%20ENGINEERING&descAlignY=68&descColor=00f0ff&descSize=16" width="100%" />
+    </p>
+    
+    <!-- ==================== ANIMATED TERMINAL TYPING ==================== -->
+    <p align="center">
+      <a href="https://git.io/typing-svg">
+        <img
+        src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=00FF41&background=0D111700&center=true&vCenter=true&multiline=true&repea
+        t=true&width=750&height=90&lines=%3E_root%40portfolio%3A~%24+./init_profile.sh;--%5B+Isaac+Lab+%7C+PCB+Design+%7C+C%2B%2B+%7C+Python+%5D--" alt="Typing SVG" />
+      </a>
+    </p>
+    
+    <!-- ==================== PROFILE VIEWS & STATUS BADGES ==================== -->
+    <p align="center">
+      <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=ACCESS_LOGS&color=00ff41&style=for-the-badge" alt="Profile Views" />
+      <img src="https://img.shields.io/badge/STATUS-BUILDING_THE_FUTURE-00f0ff?style=for-the-badge&logo=gnu-bash&logoColor=0D1117" />
+      <img src="https://img.shields.io/badge/THEME-CYBERSEC_OPS-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00ff41" />
+    </p>
+    
+    <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-  <!-- Animated Terminal Typing SVG -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F0FF&center=true&vCenter=true&width=720&lines=%5BROOT%40CYBER-ROBOTICS%5D%3A+INITIALIZING+SYSTEM...;NVIDIA+ISAAC+LAB+%7C+ROS+%7C+PCB+DESIGN;PYTHON+%26+C%2B%2B+HARDWARE+ENGINEER" alt="Typing SVG" />
-</div>
+    <!-- ==================== TERMINAL BIO (ENGLISH) ==================== -->
+    ### `>_ $ cat ./about_me.json`
 
-```bash
-┌──(operator㉿cyber-robotics)-[~]
-└─\$ cat system_profile.json
-{
-  "identity"  : "[Your Name / Alias]",
-  "languages" : ["Python", "C++"],
-  "domain"    : "Robotics | Reinforcement Learning | PCB & Embedded Design",
-  "simulation": "NVIDIA Isaac Lab / Isaac Sim / ROS",
-  "eda_tools" : "Schematic Capture & Custom PCB Layout",
-  "os"        : "Linux (Ubuntu)",
-  "mission"   : "Bridging AI simulation with custom-designed physical hardware."
-}
-Use code with caution.
+    ```json
+    {
+      "identity": "Robotics, Embedded Hardware & Systems Enthusiast",
+      "mission": "Bridging physical hardware and intelligent simulation",
+      "core_interests": [
+        "NVIDIA Isaac Lab (GPU-accelerated robot learning & physics sim)",
+        "PCB Design (Schematic capture, multi-layer layout & embedded bring-up)",
+        "C++ (High-performance systems, real-time control & firmware)",
+        "Python (AI/RL pipelines, simulation scripting & automation)"
+      ],
+      "aesthetic": "Dark terminals, clean schematics, and deterministic execution",
+      "status": "Available for collaboration on robotics, hardware & low-level systems"
+    }
+  │ “From bare-metal copper traces to GPU-accelerated physics worlds — I love building systems from the silicon up to intelligent behavior.”
 
-⚙️ Cyber-Robotics & Hardware Arsenal
-
-
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-📡 Telemetry & Compute Stats
-
-
-  
-  
-
-  
-  
-
-🛠️ Core Modules & Engineering Focus
-
-• 🦾 AI & Simulation (Python / NVIDIA Isaac Lab): Training reinforcement learning policies and simulating robotic dynamics.
-• 🤖 Robotics Middleware (ROS): Building modular robot software architectures, sensor pipelines, and kinematics control.
-• ⚡ Embedded & Control (C++): Developing real-time microcontroller firmware, signal processing, and low-level hardware communication.
-• 🔌 Custom PCB Design: Designing schematics, routing multi-layer PCBs, and prototyping custom carrier boards for robotic systems.
-
-📡 Comms Channel
-
-• GitHub: https://github.com/YOUR_USERNAME
-• Email / LinkedIn: [Your Contact Info]
-
-  ⚠️ SYSTEM NOTICE: Autonomous policies trained in simulation. Always verify voltage rails & safety limits before physical actuation.
-  
-  
-
-```
+  >_ $ ls -la ./tech_arsenal/
+   Domain                                                                                     │ Focus Areas
+  ────────────────────────────────────────────────────────────────────────────────────────────┼────────────────────────────────────────────────────────────────────────────────────────────
+   Robotics Simulation                                                                        │ NVIDIA Isaac Lab — RL environments, sim-to-real workflows, kinematics & physics tuning
+   Hardware & PCB                                                                             │ PCB Design — Schematic design, routing, power integrity, MCU/sensor integration
+   Systems & Firmware                                                                         │ C++ — Memory-safe performance, real-time loops, hardware interfacing
+   AI & Automation                                                                            │ Python — Simulation scripting, data pipelines, tooling & rapid prototyping
+  >_ $ ./run_telemetry --mode=snake
+  >_ $ ./fetch_github_metrics.py
+  >_ $ ./establish_connection
